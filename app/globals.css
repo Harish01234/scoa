@@ -2,20 +2,29 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+}
 
 :root {
   --background: #ffffff;    /* Main page background */
   --foreground: #171717;    /* Main text */
-  --card: #f9fafb;          /* Slightly different from background for depth */
+  --card: #fff0d4;          /* Slightly different from background for depth */
   --border: #e5e7eb;        /* Soft lines for dividers/buttons */
   --primary: #3b82f6;       /* Your "brand" color (e.g., Blue) */
-  --muted: #6b7280;         /* Secondary/de-emphasized text */
+  --muted: #6b7280; 
+          /* Secondary/de-emphasized text */
 }
 
 .dark {
   --background: #0a0a0a;
   --foreground: #ededed;
-  --card: #171717;          /* Lighter than background to "lift" the card */
+  --card: #525e75;          /* Lighter than background to "lift" the card */
   --border: #262626;        /* Subtle dark borders */
   --primary: #60a5fa;       /* Lighter blue for better dark-mode contrast */
   --muted: #a3a3a3;
