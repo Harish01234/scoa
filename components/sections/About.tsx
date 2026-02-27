@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
+
 export default function About() {
     const ref = useRef<HTMLElement>(null)
     const [shown, setShown] = useState(false)
@@ -44,8 +45,8 @@ export default function About() {
                             <Image
                                 src="/portrait-professional-working-from-home-night.jpg"
                                 alt="Professionals collaborating on supply chain strategy"
-                                width={600}
-                                height={400}
+                                width={640}
+                                height={500}
                                 className="w-full object-cover"
                                 loading="lazy"
                             />
@@ -65,31 +66,42 @@ export default function About() {
                     </div>
 
                     {/* Text column */}
-                    <div className="order-1 lg:order-2">
-                        <div className="chip bg-brand-50 text-brand-700">
+                    <div className="order-1 lg:order-2 max-w-xl">
+
+                        {/* Chip */}
+                        <div className="chip text-3xl bg-brand-50 text-brand-700 dark:bg-brand-900/40 dark:text-brand-200">
                             <span aria-hidden="true">🎯</span> About SCOA
                         </div>
 
-                        <h2 className="section-heading">
-                            Bridging the Skills Gap<br />
-                            <span className="text-brand-700">in Supply Chain</span>
+                        {/* Heading */}
+                        <h2 className="section-heading mt-4">
+                            Bridging the Skills Gap
+                            <br />
+                            <span className="text-brand-700 dark:text-brand-400">
+                                in Supply Chain
+                            </span>
                         </h2>
 
-                        <p className="section-sub">
+                        {/* Primary paragraph */}
+                        <p className="section-sub mt-6">
                             SCOA was created by industry professionals with a decade of logistics experience,
                             who saw an urgent need to spread supply chain skills beyond India&apos;s metro cities.
                         </p>
 
-                        <p className="mt-6 text-[1.0625rem] leading-relaxed text-slate-500">
+                        {/* Secondary paragraph */}
+                        <p className="mt-6 text-[1.0625rem] leading-relaxed text-slate-500 dark:text-slate-400">
                             Our blended online and offline programs give rural and urban youth the knowledge
                             to become financially independent — without disrupting their daily life or budget.
                         </p>
 
+                        {/* CTA */}
+                        <div className="mt-10">
+                            <Link href="/about" className="btn btn-primary">
+                                Learn More
+                                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                            </Link>
+                        </div>
 
-                        <Link href="/about" className="btn btn-primary mt-10">
-                            Learn More
-                            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                        </Link>
                     </div>
 
                 </div>
