@@ -3,7 +3,7 @@
 import React from "react"
 import Hero from "@/components/sections/Hero"
 import StatsBar from "@/components/sections/StatsBar"
-
+import About from "@/components/sections/About"
 
 export default function Homepage() {
   return (
@@ -11,6 +11,7 @@ export default function Homepage() {
     <>
       <Hero />
       <StatsBar />
+      <About />
     </>
 
   )
