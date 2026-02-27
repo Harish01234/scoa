@@ -13,7 +13,7 @@ export default function Hero() {
     return (
         <section
             aria-label="Hero"
-            className="relative min-h-screen overflow-hidden bg-gradient-to-br from-brand-900 via-brand-800 to-brand-700 pt-24"
+            className="relative min-h-screen overflow-hidden bg-backgound pt-24"
         >
             {/* Dot grid */}
             <div
@@ -51,7 +51,7 @@ export default function Hero() {
                         </h1>
 
                         {/* Description */}
-                        <p className="mx-auto mt-8 max-w-xl text-xl leading-relaxed text-blue-100/75 lg:mx-0">
+                        <p className="mx-auto mt-8 max-w-xl text-xl leading-relaxed text-card lg:mx-0">
                             The Supply Chain Operations Academy — empowering India&apos;s youth with
                             free, industry-recognised training in warehousing, delivery, and e-commerce logistics.
                         </p>

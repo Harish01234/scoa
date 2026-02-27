@@ -41,7 +41,7 @@ CSS VARIABLES (LIGHT / DARK)
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --card: #fff0d4;
+  --card: #151515;
   --border: #e5e7eb;
   --primary: #F2A520;
   --muted: #6b7280;
@@ -50,7 +50,7 @@ CSS VARIABLES (LIGHT / DARK)
 .dark {
   --background: #0a0a0a;
   --foreground: #ededed;
-  --card: #525e75;
+  --card: #79859d;
   --border: #262626;
   --primary: #60a5fa;
   --muted: #a3a3a3;
